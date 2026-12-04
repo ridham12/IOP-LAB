@@ -1,0 +1,2 @@
+Pointers in C provide direct memory access.
+File handling allows persistent data storage.
